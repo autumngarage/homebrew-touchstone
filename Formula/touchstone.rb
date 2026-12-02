@@ -1,8 +1,8 @@
 class Touchstone < Formula
   desc "Delivery baseline for agent-driven repositories: adopt, validate, steer, ship"
   homepage "https://github.com/autumngarage/touchstone"
-  url "https://github.com/autumngarage/touchstone/archive/refs/tags/v3.21.15.tar.gz"
-  sha256 "19f1f55e41d0de6f487fa376f6cea687dc10dc794b255ece74a8700ba22f445f"
+  url "https://github.com/autumngarage/touchstone/archive/refs/tags/v3.21.16.tar.gz"
+  sha256 "4ef818118f1abf02abe0f68af2a38c0af3749bc62ea1184a992c6c6b05b8cf1d"
   license "MIT"
 
   depends_on "gh"
